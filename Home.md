@@ -13,13 +13,20 @@ Welcome to the Exoplanetas-Ortograficos wiki!
 [video 3](https://youtu.be/YIyDJJBDgSc?si=1xXbZwPvCY9H66u6)
 ### Conexión aplicación en app inventor 2 con base de datos firebase
 ![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/b1d48305-a4b1-418e-b4ec-d03bdb970266)
+### Firebase Habilita funciones sin conexión en Android
+Las aplicaciones de Firebase funcionan incluso si tu app pierde temporalmente la conexión de red. Además, Firebase proporciona herramientas para la persistencia local de los datos, la administración de la presencia y el control de la latencia.
+Persistencia en disco
+Las apps de Firebase controlan las interrupciones temporales de red de manera automática. Los datos almacenados en caché están disponibles sin conexión y Firebase vuelve a enviar todas las operaciones de escritura cuando se restablece la conectividad de red.
+Cuando habilitas la persistencia en disco, la app escribe los datos de manera local en el dispositivo para poder mantener el estado mientras está sin conexión, incluso si el usuario o el sistema operativo la reinician.
+Puedes habilitar la persistencia en disco con una sola línea de código.
 
-
+![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/cfd56b4d-6911-49e9-9382-a10b9fa7b08c)
+![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/fc06f1c8-b792-4178-b40f-3533d950249e)
 
 
 ![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/767c35ef-7ee5-4a55-a841-ddb6efc77417)
 ![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/e87d89f8-64e2-482c-bfb0-d58788a392f9)
 ![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/84bd7685-3db7-4439-b19b-7ceac1b9f6b8)
-
+### 
 
 ## Web exoplanetas ortográficos
