@@ -30,3 +30,7 @@ Puedes habilitar la persistencia en disco con una sola línea de código.
 ### 
 
 ## Web exoplanetas ortográficos
+### Conexión a base de datos 
+![image](https://github.com/programacioncarolina1980/Exoplanetas-Ortograficos/assets/98441984/dcb756c4-baab-4ddc-be7f-686aa031a241)
+
+[Conexión base de datos Firebase](https://youtu.be/rx_Y1rgXWVg?si=gx6H5uCWtqrUcJW1)
