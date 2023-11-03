@@ -8,7 +8,7 @@ Welcome to the Exoplanetas-Ortograficos wiki!
 [video 1](https://youtu.be/wVOW5Nmm_OY?si=zpaTuc8WkjZnYEs8)
 ### Como exportar o importar fichero AIA desde mi app inventor 2
 [video 2](https://youtu.be/dTOj7nUgPXA?si=Dnil-TyIxqPUMFfA)
-### Música de fondo en los juegos
+### Música de fondo en los juegos y como colapsar bloques.
 [video 3](https://youtu.be/Rqb8QqmRM90?si=TTtGNsmYqYQFt0cd)
 ### Para creación de formularios con login y contraseña 
 
